@@ -2,7 +2,7 @@
 name: docker-mastery
 description: >-
   Docker 生产级容器化架构、多阶段瘦身构建、安全基线与微服务编排规范技能。
-  基于 Docker 官方最佳实践与 CIS Docker Benchmark 安全基线。
+  当任务涉及 Dockerfile 编写/瘦身、容器化部署、镜像构建优化或 docker-compose 编排时自动激活。
   涵盖多阶段构建 (Multi-stage Build) 极致瘦身、基础镜像选型矩阵 (Go scratch/distroless, Python/Node slim 防 musl 坑)、
   Layer 缓存优化与变动频次排序、.dockerignore 严格资产排查、Non-root 专属用户最小权限安全红线、
   1号进程 (PID 1) 信号转发与僵死进程治理 (tini/dumb-init)、优雅停机 (STOPSIGNAL SIGTERM)、
